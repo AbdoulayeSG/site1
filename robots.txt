@@ -1,0 +1,18 @@
+# robots.txt — Éditions du Sablier
+# https://sablier-books.netlify.app/robots.txt
+
+User-agent: *
+Allow: /
+
+# Bloquer les pages inutiles pour le SEO
+Disallow: /mon-compte
+Disallow: /panier
+Disallow: /checkout
+Disallow: /recherche?
+Disallow: /admin/
+
+# Crawl-delay recommandé
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://sablier-books.netlify.app/sitemap.xml

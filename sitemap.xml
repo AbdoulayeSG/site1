@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- ============================================================
+       ACCUEIL
+       Note : canonical pointe vers /catalogue — une seule entrée
+       pour éviter le contenu dupliqué entre / et /catalogue
+       ============================================================ -->
+  <url>
+    <loc>https://sablier-books.netlify.app/catalogue</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sablier-books.netlify.app/catalogue"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sablier-books.netlify.app/en/catalogue"/>
+    <lastmod>2025-06-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- ============================================================
+       CATÉGORIES DU CATALOGUE
+       ============================================================ -->
+  <url>
+    <loc>https://sablier-books.netlify.app/catalogue/litterature-africaine</loc>
+    <lastmod>2025-06-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/catalogue/sciences-maths</loc>
+    <lastmod>2025-06-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/catalogue/informatique</loc>
+    <lastmod>2025-06-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/catalogue/philosophie</loc>
+    <lastmod>2025-06-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/catalogue/histoire</loc>
+    <lastmod>2025-06-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/catalogue/roman-policier</loc>
+    <lastmod>2025-06-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/catalogue/poesie</loc>
+    <lastmod>2025-06-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/catalogue/jeunesse</loc>
+    <lastmod>2025-06-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/catalogue/biographie</loc>
+    <lastmod>2025-06-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- ============================================================
+       FICHES LIVRES — avec images imbriquées (format correct)
+       ============================================================ -->
+  <url>
+    <loc>https://sablier-books.netlify.app/livre/la-greve-des-battu</loc>
+    <image:image>
+      <image:loc>https://sablier-books.netlify.app/covers/la-greve-des-battu.jpg</image:loc>
+      <image:title>La Grève des Bàttu — Aminata Sow Fall</image:title>
+      <image:caption>Couverture du livre La Grève des Bàttu d'Aminata Sow Fall</image:caption>
+    </image:image>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/livre/une-si-longue-lettre</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/livre/les-bouts-de-bois-de-dieu</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/livre/l-aventure-ambigue</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/livre/discours-sur-le-colonialisme</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/livre/peau-noire-masques-blancs</loc>
+    <lastmod>2025-01-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ============================================================
+       PAGES AUTEURS
+       ============================================================ -->
+  <url>
+    <loc>https://sablier-books.netlify.app/auteurs</loc>
+    <lastmod>2025-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/auteur/aminata-sow-fall</loc>
+    <lastmod>2025-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/auteur/sembene-ousmane</loc>
+    <lastmod>2025-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/auteur/mariama-ba</loc>
+    <lastmod>2025-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- ============================================================
+       PAGES COMMERCIALES
+       ============================================================ -->
+  <url>
+    <loc>https://sablier-books.netlify.app/nouveautes</loc>
+    <lastmod>2025-06-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/meilleures-ventes</loc>
+    <lastmod>2025-06-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/promotions</loc>
+    <lastmod>2025-06-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- ============================================================
+       PAGES INSTITUTIONNELLES
+       ============================================================ -->
+  <url>
+    <loc>https://sablier-books.netlify.app/a-propos</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://sablier-books.netlify.app/contact</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>

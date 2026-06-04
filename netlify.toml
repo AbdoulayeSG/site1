@@ -1,0 +1,10 @@
+[[plugins]]
+  package = "@netlify/plugin-sitemap"
+
+  [plugins.inputs]
+    buildDir = "."
+    prettyURLs = true
+    exclude = [
+      "/404",
+      "/en/**"
+    ]

@@ -1,0 +1,25 @@
+{
+  "name": "Éditions du Sablier",
+  "short_name": "Sablier Books",
+  "description": "Librairie en ligne au Sénégal — 2 847 livres disponibles",
+  "start_url": "/catalogue",
+  "display": "standalone",
+  "background_color": "#2C1A0E",
+  "theme_color": "#C8892E",
+  "lang": "fr",
+  "orientation": "portrait-primary",
+  "categories": ["books", "shopping", "education"],
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "screenshots": [
+    { "src": "/assets/screenshot-mobile.png", "sizes": "390x844", "type": "image/png", "form_factor": "narrow" },
+    { "src": "/assets/screenshot-desktop.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide" }
+  ],
+  "shortcuts": [
+    { "name": "Nouveautés", "url": "/nouveautes", "description": "Voir les dernières parutions" },
+    { "name": "Promotions", "url": "/promotions", "description": "Livres en promotion" },
+    { "name": "Littérature africaine", "url": "/catalogue/litterature-africaine", "description": "Romans et récits africains" }
+  ]
+}
